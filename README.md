@@ -141,6 +141,12 @@ Puedes personalizar el proyecto fácilmente:
 - Agregar sistema de autenticación para editar contenido.
 - Implementar carga de imágenes segura desde el backend.
 
+## 🌐 Enlace al hosting
+> 🔗 http://daniloti.infinityfree.me/index.php
+
+## 🐙 Repositorio GitHub
+> https://github.com/ElDaniT/Proyecto-Danilo
+
 **Danilo Tonato**  
 Estudiante de Ingeniería en Tecnologías de la Información — 6to Semestre  
 Quito, Ecuador — 2026
